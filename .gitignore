@@ -1,0 +1,9 @@
+# Secrets and local agent state — never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+**/credentials*
+**/secrets*
+.DS_Store
