@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "canpocket": {
+      "url": "https://canpocket.ai/api/mcp"
+    }
+  }
+}
